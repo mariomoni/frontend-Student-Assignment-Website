@@ -1,0 +1,247 @@
+/* Sidebar Styling */
+.sidebar-professional {
+    min-width: 260px;
+    max-width: 260px;
+    height: 100vh;
+    background: #002147; /* SIT Navy */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+}
+
+.sidebar-header {
+    padding: 30px 25px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo-box {
+    background: #b38b00; /* SIT Gold */
+    color: #002147;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    border-radius: 8px;
+    margin-right: 12px;
+}
+
+.brand-text {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 20px 0;
+    flex-grow: 1;
+}
+
+.nav-links li {
+    padding: 5px 25px;
+}
+
+.nav-links a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-links a i {
+    width: 25px;
+    font-size: 1.1rem;
+    margin-right: 15px;
+}
+
+.nav-links li.active a, .nav-links a:hover {
+    background: rgba(179, 139, 0, 0.15); /* Gold Tint */
+    color: #b38b00;
+}
+
+.nav-spacer {
+    height: 50px;
+}
+
+/* Upload Area Styling */
+.upload-drop-zone {
+    border: 2px dashed #e2e8f0;
+    background: #f8fafc;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.upload-drop-zone:hover {
+    background: #f1f5f9;
+    border-color: #b38b00;
+}
+
+.btn-navy {
+    background-color: #002147;
+    color: white;
+}
+/* Sidebar and Layout logic was in previous step, here are the dashboard tweaks */
+
+.bg-gold-soft { background-color: rgba(179, 139, 0, 0.1); }
+.bg-navy-soft { background-color: rgba(0, 33, 71, 0.05); }
+
+.ls-1 { letter-spacing: 1px; font-size: 0.65rem; }
+
+.btn-gold {
+    background-color: #b38b00;
+    color: #002147;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #d4a017;
+    color: #002147;
+}
+
+/* Table Enhancements */
+.table thead th {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-top: none;
+    color: #64748b;
+}
+
+.table tbody td {
+    font-size: 0.85rem;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* Scrollbar for Sidebar */
+.sidebar-professional::-webkit-scrollbar {
+    width: 4px;
+}
+.sidebar-professional::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.1);
+}
+/* Course Card Styling */
+.course-card {
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(0,0,0,0.02) !important;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 33, 71, 0.1) !important;
+    border-color: var(--gold) !important;
+}
+
+.course-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Custom Progress Bar for Syllabus Tracking */
+.progress-bar {
+    border-radius: 10px;
+    background-color: var(--navy);
+}
+
+.progress {
+    background-color: #eef2f7;
+    border-radius: 10px;
+    overflow: visible;
+}
+
+/* Filter Buttons */
+.btn-outline-navy {
+    border: 2px solid var(--navy);
+    color: var(--navy);
+}
+
+.btn-outline-navy:hover {
+    background-color: var(--navy);
+    color: white;
+}
+
+/* Search Box Focus */
+.search-box .form-control:focus {
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 2px var(--gold-soft);
+}
+/* Avatar Styling */
+.avatar-sm {
+    width: 32px;
+    height: 32px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Input Fields in Tables */
+.table .form-control-sm {
+    padding: 0.25rem 0.5rem;
+    font-weight: 700;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+}
+
+.table .form-control-sm:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px var(--gold-soft);
+}
+
+/* Border Accents for Grading */
+.border-navy-subtle { border-color: rgba(0, 33, 71, 0.2) !important; }
+.border-danger-subtle { border-color: rgba(220, 53, 69, 0.2) !important; }
+
+/* Action Button Transitions */
+.btn-outline-navy {
+    border: 1px solid var(--navy);
+    color: var(--navy);
+}
+
+.btn-outline-navy:hover {
+    background-color: var(--navy);
+    color: white;
+}
+
+/* Settings Navigation */
+.settings-nav .list-group-item {
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: 0.3s;
+}
+
+.settings-nav .list-group-item.active {
+    background-color: var(--navy-soft);
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.settings-nav .list-group-item:hover:not(.active) {
+    background-color: #f8fafc;
+    color: var(--navy);
+}
+
+/* Form Styling within Cards */
+.form-control:read-only {
+    background-color: #f1f5f9 !important;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* Switch Styling */
+.form-check-input:checked {
+    background-color: var(--navy);
+    border-color: var(--navy);
+}

@@ -1,0 +1,183 @@
+:root {
+    --navy: #002147;
+    --gold: #b38b00;
+    --gold-soft: #fff9e6;
+    --danger: #dc3545;
+}
+
+body { font-family: 'Inter', sans-serif; }
+.academic-serif { font-family: 'Playfair Display', serif; }
+
+.bg-navy { background-color: var(--navy); }
+.text-navy { color: var(--navy); }
+.text-gold { color: var(--gold); }
+.bg-gold-soft { background-color: var(--gold-soft); }
+
+.ls-1 { letter-spacing: 1px; }
+
+/* Buttons */
+.btn-navy {
+    background: var(--navy);
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+.btn-navy:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* Deadline UI Elements */
+.deadline-item {
+    transition: transform 0.2s;
+}
+.deadline-item:hover {
+    transform: scale(1.02);
+}
+
+.date-box {
+    background: white;
+    padding: 5px 12px;
+    border-radius: 4px;
+    min-width: 55px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Step Numbers */
+.step-num {
+    font-size: 2.5rem;
+    font-weight: 800;
+    opacity: 0.2;
+    font-family: 'Playfair Display', serif;
+}
+
+.shadow-xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Color Palette Extensions */
+.bg-navy { background-color: #002147; }
+.text-navy { color: #002147; }
+.text-gold { color: #b38b00; }
+.bg-danger-soft { background-color: rgba(220, 53, 69, 0.1); }
+.bg-warning-soft { background-color: rgba(255, 193, 7, 0.1); }
+.bg-success-soft { background-color: rgba(25, 135, 84, 0.1); }
+
+/* Sidebar Active State */
+.list-group-item.active {
+    background-color: #f1f5f9 !important;
+    color: #002147 !important;
+    font-weight: 700;
+}
+
+/* Card Visual Hierarchy */
+.task-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid transparent;
+}
+
+.task-card:hover {
+    transform: translateX(10px);
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05) !important;
+}
+
+/* Buttons */
+.btn-navy {
+    background-color: #002147;
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn-navy:hover {
+    background-color: #b38b00;
+    color: white;
+}
+
+.btn-outline-navy {
+    border: 2px solid #002147;
+    color: #002147;
+    font-weight: 600;
+}
+/* Sidebar Guide Nav */
+.side-guide-nav .nav-link {
+    color: #64748b;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.side-guide-nav .nav-link:hover {
+    background-color: rgba(0, 33, 71, 0.05);
+    color: var(--navy);
+}
+
+.side-guide-nav .nav-link.active {
+    background-color: var(--navy);
+    color: white !important;
+}
+
+/* Documentation Typography */
+section h4 {
+    margin-top: 20px;
+    color: var(--navy);
+}
+
+code {
+    background: #f1f5f9;
+    color: #4e31aa;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Table Style */
+.table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748b;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.bg-gold-soft {
+    background-color: #fff9e6;
+}
+/* Background & Visuals */
+.bg-navy { background-color: #002147; }
+.text-navy { color: #002147; }
+.text-gold { color: #b38b00; }
+.bg-white-10 { background: rgba(255, 255, 255, 0.1); }
+.border-white-10 { border-color: rgba(255, 255, 255, 0.1) !important; }
+
+.login-bg-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b38b00' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    z-index: 0;
+}
+
+/* Form Styling */
+.form-control:focus {
+    background-color: #fff !important;
+    border-color: #002147;
+    box-shadow: none;
+}
+
+.input-group-text {
+    color: #94a3b8;
+}
+
+.ls-1 { letter-spacing: 1px; }
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .login-form-container {
+        padding: 20px;
+    }
+}

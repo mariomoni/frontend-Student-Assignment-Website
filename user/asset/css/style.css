@@ -1,0 +1,251 @@
+:root {
+    --primary: #4e73df;
+    --bg-light: #f8f9fc;
+    --sidebar-dark: #1e293b;
+    --text-main: #334155;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar-professional {
+    width: 260px;
+    height: 100vh;
+    background: var(--sidebar-dark);
+    position: fixed;
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-box {
+    width: 40px;
+    height: 40px;
+    background: var(--primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 3rem;
+}
+
+.nav-links li {
+    margin-bottom: 0.5rem;
+}
+
+.nav-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-links li.active a, .nav-links a:hover {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.nav-links i { margin-right: 15px; }
+
+/* Content Area */
+.content-area {
+    margin-left: 260px;
+    padding: 0 2rem;
+}
+
+.top-nav {
+    height: 80px;
+    background: transparent;
+}
+
+.search-bar {
+    position: relative;
+    background: white;
+    padding: 8px 15px;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 250px;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Progress Bar */
+.progress { height: 8px; border-radius: 10px; }
+/* Course Card Enhancements */
+.course-card {
+    border-radius: 20px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.course-card .card-header {
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.rounded-top-4 {
+    border-top-left-radius: 20px !important;
+    border-top-right-radius: 20px !important;
+}
+
+/* Specific Badge colors for Course Status */
+.bg-info { background-color: #36b9cc !important; }
+.bg-warning { background-color: #f6c23e !important; }
+.bg-success { background-color: #1cc88a !important; }
+
+/* Content Padding adjustment */
+.content-area {
+    padding-bottom: 50px;
+}
+
+/* Custom Table Styling */
+.custom-table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    color: #64748b;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.custom-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Status Badges - Soft Colors */
+.bg-soft-success { background-color: #dcfce7 !important; }
+.bg-soft-warning { background-color: #fef9c3 !important; }
+.bg-soft-danger { background-color: #fee2e2 !important; }
+
+/* Small Icon Box */
+.icon-shape-sm {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+/* File Upload Area */
+.border-dashed {
+    border-style: dashed !important;
+}
+
+.upload-area:hover {
+    border-color: var(--primary) !important;
+    cursor: pointer;
+}
+
+.extra-small {
+    font-size: 0.7rem;
+}
+
+/* GPA Metric Cards */
+.card h2 {
+    letter-spacing: -1px;
+}
+
+.extra-small {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+}
+
+/* Table Enhancements */
+.custom-table tbody td {
+    padding: 1.2rem 0.75rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Background Opacity Utilities */
+.bg-opacity-10 {
+    --bs-bg-opacity: 0.1;
+}
+
+/* Print simulation styling */
+@media print {
+    #sidebar { display: none; }
+    .content-area { margin-left: 0; padding: 0; }
+    .btn, .top-nav { display: none; }
+}
+
+/* Settings Tab Navigation */
+.nav-pills .nav-link {
+    color: var(--text-main);
+    font-weight: 500;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--primary) !important;
+    color: white !important;
+    box-shadow: 0 4px 12px rgba(78, 115, 223, 0.2);
+}
+
+.nav-pills .nav-link:hover:not(.active) {
+    background-color: #f1f5f9;
+    transform: translateX(5px);
+}
+
+/* Form Controls */
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(78, 115, 223, 0.1);
+}
+
+.form-control[readonly] {
+    background-color: #f8f9fc;
+    cursor: not-allowed;
+}
+
+/* Utility */
+.extra-small {
+    font-size: 0.75rem;
+}
